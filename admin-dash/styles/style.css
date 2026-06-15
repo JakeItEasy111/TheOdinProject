@@ -1,0 +1,225 @@
+@import "/styles/global.css";
+
+body {
+    display:flex;
+    flex-direction: row;
+    height: 100vh;
+    overflow: hidden;   
+}
+
+.sidebar {
+    background-color: #348bee;
+    color: white;
+    padding: 25px;
+    display: grid;
+    grid-template-rows: 1fr 9fr;
+    flex:1;
+}
+
+.title {
+    display:flex;
+    align-items: center;
+    gap: 0.5em;
+    font-size: 1.5em;
+    font-weight:bold;
+}
+
+main {
+    flex: 5;
+    background-color: #d2d7e5;
+    display:flex;
+    flex-direction: column;
+}
+
+header {
+    flex: 1;
+    padding: 10px;
+    display:flex; 
+    gap:1em;
+    flex-direction: column;
+    box-shadow: 0px 1px 10px rgba(0,0,0,0.25);
+    background-color: white;
+}
+
+.hero {
+    flex:1;
+    display: grid;
+    grid-template-columns: 1fr 9fr 1fr 1fr 2fr;
+    grid-template-rows: minmax(0, 1fr); /* Forces grid items to shrink cleanly */
+    gap: 1.4em;
+    align-items: center;
+    justify-items: center;
+    font-weight:bold;
+}
+
+.searchbar {
+    width: min(100%, 50rem);
+    height:75%;
+    border-radius:10rem;
+    border: none;
+    padding: 0px 20px;
+    background-color: #eee;
+}
+
+.profile {
+    flex:1;
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    align-items: center;
+    justify-items: center;
+}
+
+.profile-icon svg {
+    width: 2em;
+    height: 2em;
+}
+.profile-icon-large svg {
+    width: 5em;
+    height: 5em;
+}
+
+.profile-buttons{
+    display:flex;
+    gap: 1em;
+    grid-column-start: 7;
+    height: 40%;
+}
+
+.profile-greeting {
+    font-weight:bold; 
+    grid-area: 1 / 2 / 2 / 4; /* row-start / column-start / row-end / column-end */
+
+    h4{
+        font-size: 0.75em;
+    }
+
+    h2 {
+        font-size: 1.5em;
+    }
+}
+
+.content {
+    flex: 5;
+    display: grid;
+    grid-template-columns: 5fr 2fr;
+    gap: 2em;
+    padding: 20px;
+    grid-template-rows: minmax(0, 1fr); /* Forces grid items to shrink cleanly */
+    overflow:hidden;
+    height:100%;
+}
+
+.project-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto auto; /* Rows adapt to card height instead of breaking */
+    gap: 1.4em;
+    padding: 10px 0px 10px 0px;
+}
+
+.card {
+    display: flex; 
+    flex-direction: column;
+    background-color: white;
+    box-shadow: 0px 0px 5px rgba(0,0,0,0.25);
+    padding:10px;
+    border-radius: 0.5rem;
+}
+
+.project-cards .card {
+    border-left: 8px solid #ee9a34;
+}
+
+.card-footer {
+    margin-top: auto; /* Pushes footer to the bottom of the card */
+    display:flex;
+    justify-content: flex-end;
+    gap:0.75em;
+    padding: 10px;
+}
+
+.btn {
+    border-radius: 10rem; 
+    width: 6rem; 
+    background-color: #348bee;
+    text-align:center;
+    border: none;
+    color: white;
+
+    &:hover {
+        background-color: #085cbc
+    }
+}
+
+.updates {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.announcements-section {
+    display:flex;
+    flex-direction: column;
+    gap: 0.75em;
+}
+
+.announcement {
+    padding: 6px 0px 12px 0px;
+    border-bottom: 2px solid rgb(204, 205, 206);
+}
+
+.announcements-card {
+    
+    padding: 20px;
+    h3 {
+        font-size: 0.9em;
+        font-weight: bold;
+    }
+    p {
+        font-size:0.7em;
+    }
+    :last-child {
+        border-bottom: none;
+    }
+}
+
+.trending {
+    display:flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.trending-card {
+    display:flex;
+    flex-direction: column;
+    gap: 0.5em;
+}
+
+.trending-profile {
+    display:flex;
+    flex-direction: row;
+    gap: 1em;
+    align-items: center;
+
+    svg {
+        width: 2.5em;
+        height: 2.5em;
+    }
+}
+
+.trending-profile-info {
+    display:flex;
+    flex-direction: column;
+
+    h4 {
+        font-size: 0.75em;
+        font-weight: bold;
+    }
+
+    h3 {
+        font-size: .9em; 
+        font-weight: 600;
+        color: gray;
+    }
+}
+
